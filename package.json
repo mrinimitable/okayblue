@@ -1,0 +1,18 @@
+{
+  "name": "okayblue",
+  "description": "Open Source ERP System powered by the Mrinimitable Framework",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrinimitable/okayblue.git"
+  },
+  "homepage": "https://mrinimitable.io/okayblue",
+  "author": "Mrinimitable Technologies Pvt. Ltd.",
+  "license": "GPL-3.0",
+  "bugs": {
+    "url": "https://github.com/mrinimitable/okayblue/issues"
+  },
+  "devDependencies": {},
+  "dependencies": {
+    "onscan.js": "^1.5.2"
+  }
+}

@@ -1,0 +1,34 @@
+# Copyright (c) 2017, Mrinimitable and Contributors
+# License: GNU General Public License v3. See license.txt
+
+
+import mrinimitable
+
+
+def execute():
+	mrinimitable.reload_doc("stock", "doctype", "item_barcode")
+	if mrinimitable.get_all("Item Barcode", limit=1):
+		return
+	if "barcode" not in mrinimitable.db.get_table_columns("Item"):
+		return
+
+	items_barcode = mrinimitable.db.sql("select name, barcode from tabItem where barcode is not null", as_dict=True)
+	mrinimitable.reload_doc("stock", "doctype", "item")
+
+	for item in items_barcode:
+		barcode = item.barcode.strip()
+
+		if barcode and "<" not in barcode:
+			try:
+				mrinimitable.get_doc(
+					{
+						"idx": 0,
+						"doctype": "Item Barcode",
+						"barcode": barcode,
+						"parenttype": "Item",
+						"parent": item.name,
+						"parentfield": "barcodes",
+					}
+				).insert()
+			except (mrinimitable.DuplicateEntryError, mrinimitable.UniqueValidationError):
+				continue

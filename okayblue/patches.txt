@@ -1,0 +1,442 @@
+[pre_model_sync]
+okayblue.patches.v12_0.update_is_cancelled_field
+okayblue.patches.v11_0.rename_production_order_to_work_order
+okayblue.patches.v13_0.add_bin_unique_constraint
+okayblue.patches.v11_0.refactor_naming_series
+okayblue.patches.v11_0.refactor_autoname_naming
+okayblue.patches.v14_0.change_is_subcontracted_fieldtype
+execute:mrinimitable.reload_doc("accounts", "doctype", "POS Payment Method") #2020-05-28
+okayblue.patches.v4_2.update_requested_and_ordered_qty #2021-03-31
+okayblue.patches.v5_7.update_item_description_based_on_item_master
+okayblue.patches.v4_2.repost_reserved_qty #2021-03-31
+okayblue.patches.v8_1.removed_roles_from_gst_report_non_indian_account #16-08-2018
+okayblue.patches.v10_0.fichier_des_ecritures_comptables_for_france
+okayblue.patches.v10_0.rename_price_to_rate_in_pricing_rule
+okayblue.patches.v10_0.set_currency_in_pricing_rule
+okayblue.patches.v10_0.update_translatable_fields
+execute:mrinimitable.delete_doc('DocType', 'Production Planning Tool', ignore_missing=True)
+okayblue.patches.v11_0.rename_duplicate_item_code_values
+okayblue.patches.v11_0.make_quality_inspection_template
+okayblue.patches.v11_0.merge_land_unit_with_location
+okayblue.patches.v11_0.add_index_on_nestedset_doctypes
+okayblue.patches.v11_0.remove_modules_setup_page
+okayblue.patches.v11_0.update_department_lft_rgt
+okayblue.patches.v11_0.uom_conversion_data #30-06-2018
+okayblue.patches.v11_0.update_account_type_in_party_type
+okayblue.patches.v11_0.rename_supplier_type_to_supplier_group
+okayblue.patches.v10_1.transfer_subscription_to_auto_repeat
+okayblue.patches.v11_0.update_brand_in_item_price
+okayblue.patches.v11_0.create_default_success_action
+okayblue.patches.v11_0.rebuild_tree_for_company
+okayblue.patches.v11_0.create_department_records_for_each_company
+okayblue.patches.v11_0.make_location_from_warehouse
+okayblue.patches.v11_0.make_asset_finance_book_against_old_entries
+okayblue.patches.v11_0.check_buying_selling_in_currency_exchange
+okayblue.patches.v11_0.move_item_defaults_to_child_table_for_multicompany #02-07-2018 #19-06-2019
+okayblue.patches.v11_0.rename_overproduction_percent_field
+okayblue.patches.v11_0.update_backflush_subcontract_rm_based_on_bom
+okayblue.patches.v11_0.rename_members_with_naming_series #04-06-2018
+okayblue.patches.v11_0.set_update_field_and_value_in_workflow_state
+okayblue.patches.v11_0.update_total_qty_field
+okayblue.patches.v11_0.update_sales_partner_type
+okayblue.patches.v11_0.rename_asset_adjustment_doctype
+okayblue.patches.v11_0.set_user_permissions_for_department
+okayblue.patches.v11_0.hr_ux_cleanups
+okayblue.patches.v11_0.set_department_for_doctypes
+okayblue.patches.v11_0.update_allow_transfer_for_manufacture
+okayblue.patches.v11_0.add_item_group_defaults
+okayblue.patches.v11_0.add_expense_claim_default_account
+okayblue.patches.v11_0.make_job_card
+okayblue.patches.v11_0.add_default_dispatch_notification_template
+okayblue.patches.v11_0.add_market_segments
+okayblue.patches.v11_0.add_sales_stages
+execute:mrinimitable.delete_doc_if_exists("Page", "sales-analytics")
+execute:mrinimitable.delete_doc_if_exists("Page", "purchase-analytics")
+execute:mrinimitable.delete_doc_if_exists("Page", "stock-analytics")
+execute:mrinimitable.delete_doc_if_exists("Page", "production-analytics")
+okayblue.patches.v10_0.item_barcode_childtable_migrate # 16-02-2019
+okayblue.patches.v11_0.update_delivery_trip_status
+okayblue.patches.v11_0.rename_bom_wo_fields
+okayblue.patches.v11_0.renamed_from_to_fields_in_project
+okayblue.patches.v11_1.setup_guardian_role
+execute:mrinimitable.delete_doc('DocType', 'Notification Control')
+okayblue.patches.v11_0.remove_barcodes_field_from_copy_fields_to_variants
+okayblue.patches.v12_0.set_task_status
+okayblue.patches.v11_0.make_italian_localization_fields # 26-03-2019
+okayblue.patches.v12_0.add_item_name_in_work_orders
+okayblue.patches.v12_0.update_pricing_rule_fields
+okayblue.patches.v11_1.make_job_card_time_logs
+okayblue.patches.v12_0.rename_pricing_rule_child_doctypes
+okayblue.patches.v12_0.move_target_distribution_from_parent_to_child
+okayblue.patches.v12_0.stock_entry_enhancements
+okayblue.patches.v10_0.item_barcode_childtable_migrate # 16-02-2019 #25-06-2019
+okayblue.patches.v12_0.make_item_manufacturer
+okayblue.patches.v12_0.move_item_tax_to_item_tax_template
+okayblue.patches.v11_1.set_variant_based_on
+okayblue.patches.v11_1.woocommerce_set_creation_user
+okayblue.patches.v11_1.rename_depends_on_lwp
+execute:mrinimitable.delete_doc("Report", "Inactive Items")
+okayblue.patches.v11_1.delete_scheduling_tool
+okayblue.patches.v12_0.rename_tolerance_fields
+execute:mrinimitable.delete_doc_if_exists("Page", "support-analytics")
+okayblue.patches.v12_0.remove_patient_medical_record_page
+okayblue.patches.v11_1.move_customer_lead_to_dynamic_column
+okayblue.patches.v11_1.set_default_action_for_quality_inspection
+okayblue.patches.v11_1.delete_bom_browser
+okayblue.patches.v11_1.set_missing_title_for_quotation
+okayblue.patches.v11_1.update_bank_transaction_status
+okayblue.patches.v11_1.renamed_delayed_item_report
+okayblue.patches.v11_1.set_missing_opportunity_from
+okayblue.patches.v12_0.set_quotation_status
+okayblue.patches.v12_0.set_priority_for_support
+okayblue.patches.v12_0.delete_priority_property_setter
+okayblue.patches.v12_0.set_default_batch_size
+execute:mrinimitable.delete_doc("DocType", "Project Task")
+okayblue.patches.v11_1.update_default_supplier_in_item_defaults
+okayblue.patches.v12_0.update_due_date_in_gle
+okayblue.patches.v12_0.add_default_buying_selling_terms_in_company
+okayblue.patches.v12_0.create_accounting_dimensions_in_missing_doctypes #2020-05-11
+okayblue.patches.v11_1.set_status_for_material_request_type_manufacture
+okayblue.patches.v12_0.move_plaid_settings_to_doctype
+execute:mrinimitable.reload_doc('desk', 'doctype', 'dashboard_chart_link')
+execute:mrinimitable.reload_doc('desk', 'doctype', 'dashboard')
+execute:mrinimitable.reload_doc('desk', 'doctype', 'dashboard_chart_source')
+execute:mrinimitable.reload_doc('desk', 'doctype', 'dashboard_chart')
+execute:mrinimitable.reload_doc('desk', 'doctype', 'dashboard_chart_field')
+okayblue.patches.v12_0.remove_bank_remittance_custom_fields
+okayblue.patches.v12_0.move_credit_limit_to_customer_credit_limit
+okayblue.patches.v12_0.add_variant_of_in_item_attribute_table
+okayblue.patches.v12_0.rename_bank_account_field_in_journal_entry_account
+okayblue.patches.v12_0.set_produced_qty_field_in_sales_order_for_work_order
+okayblue.patches.v12_0.set_cwip_and_delete_asset_settings
+okayblue.patches.v12_0.set_expense_account_in_landed_cost_voucher_taxes
+okayblue.patches.v12_0.replace_accounting_with_accounts_in_home_settings
+okayblue.patches.v12_0.set_automatically_process_deferred_accounting_in_accounts_settings
+okayblue.patches.v12_0.set_payment_entry_status
+okayblue.patches.v12_0.update_owner_fields_in_acc_dimension_custom_fields
+okayblue.patches.v12_0.update_price_or_product_discount
+okayblue.patches.v12_0.set_production_capacity_in_workstation
+okayblue.patches.v12_0.set_employee_preferred_emails
+okayblue.patches.v12_0.set_against_blanket_order_in_sales_and_purchase_order
+okayblue.patches.v12_0.set_cost_center_in_child_table_of_expense_claim
+okayblue.patches.v12_0.set_lead_title_field
+okayblue.patches.v12_0.set_permission_einvoicing
+okayblue.patches.v12_0.create_irs_1099_field_united_states
+okayblue.patches.v12_0.move_bank_account_swift_number_to_bank
+okayblue.patches.v12_0.rename_bank_reconciliation
+okayblue.patches.v12_0.rename_bank_reconciliation_fields # 2020-01-22
+okayblue.patches.v12_0.set_purchase_receipt_delivery_note_detail
+okayblue.patches.v12_0.add_permission_in_lower_deduction
+okayblue.patches.v12_0.set_received_qty_in_material_request_as_per_stock_uom
+okayblue.patches.v12_0.rename_account_type_doctype
+okayblue.patches.v12_0.recalculate_requested_qty_in_bin
+okayblue.patches.v12_0.set_total_batch_quantity
+okayblue.patches.v12_0.rename_mws_settings_fields
+okayblue.patches.v12_0.set_updated_purpose_in_pick_list
+okayblue.patches.v12_0.repost_stock_ledger_entries_for_target_warehouse
+okayblue.patches.v12_0.update_end_date_and_status_in_email_campaign
+okayblue.patches.v12_0.fix_quotation_expired_status
+okayblue.patches.v12_0.rename_pos_closing_doctype
+okayblue.patches.v13_0.replace_pos_payment_mode_table #2020-12-29
+execute:mrinimitable.delete_doc_if_exists("Page", "appointment-analytic")
+execute:mrinimitable.rename_doc("Desk Page", "Getting Started", "Home", force=True)
+okayblue.patches.v12_0.unset_customer_supplier_based_on_type_of_item_price
+okayblue.patches.v12_0.set_valid_till_date_in_supplier_quotation
+okayblue.patches.v12_0.set_serial_no_status #2020-05-21
+okayblue.patches.v12_0.update_price_list_currency_in_bom
+execute:mrinimitable.reload_doctype('Dashboard')
+execute:mrinimitable.reload_doc('desk', 'doctype', 'number_card_link')
+execute:mrinimitable.delete_doc_if_exists('Dashboard', 'Accounts')
+okayblue.patches.v13_0.update_actual_start_and_end_date_in_wo
+okayblue.patches.v12_0.update_bom_in_so_mr
+execute:mrinimitable.delete_doc("Report", "Department Analytics")
+okayblue.patches.v12_0.update_uom_conversion_factor
+okayblue.patches.v13_0.replace_pos_page_with_point_of_sale_page
+okayblue.patches.v13_0.delete_old_purchase_reports
+okayblue.patches.v12_0.set_italian_import_supplier_invoice_permissions
+okayblue.patches.v13_0.update_subscription
+okayblue.patches.v12_0.unhide_cost_center_field
+okayblue.patches.v13_0.update_sla_enhancements
+okayblue.patches.v13_0.update_deferred_settings
+okayblue.patches.v12_0.set_multi_uom_in_rfq
+okayblue.patches.v13_0.delete_old_sales_reports
+execute:mrinimitable.delete_doc_if_exists("DocType", "Bank Reconciliation")
+execute:mrinimitable.reload_doc("regional", "doctype", "e_invoice_settings")
+okayblue.patches.v13_0.loyalty_points_entry_for_pos_invoice #22-07-2020
+okayblue.patches.v12_0.fix_percent_complete_for_projects
+okayblue.patches.v13_0.delete_report_requested_items_to_order
+okayblue.patches.v12_0.update_item_tax_template_company
+okayblue.patches.v13_0.move_branch_code_to_bank_account
+okayblue.patches.v13_0.add_standard_navbar_items #2021-03-24
+okayblue.patches.v13_0.stock_entry_enhancements
+okayblue.patches.v12_0.rename_lost_reason_detail
+okayblue.patches.v13_0.drop_razorpay_payload_column
+okayblue.patches.v13_0.rename_issue_doctype_fields
+okayblue.patches.v13_0.change_default_pos_print_format
+okayblue.patches.v13_0.set_youtube_video_id
+okayblue.patches.v13_0.set_app_name
+okayblue.patches.v13_0.print_uom_after_quantity_patch
+okayblue.patches.v13_0.set_payment_channel_in_payment_gateway_account
+execute:mrinimitable.delete_doc("Report", "Quoted Item Comparison")
+okayblue.patches.v13_0.update_member_email_address
+okayblue.patches.v13_0.update_pos_closing_entry_in_merge_log
+okayblue.patches.v13_0.add_po_to_global_search
+okayblue.patches.v13_0.update_returned_qty_in_pr_dn
+okayblue.patches.v13_0.create_uae_pos_invoice_fields
+okayblue.patches.v13_0.update_project_template_tasks
+okayblue.patches.v13_0.convert_qi_parameter_to_link_field
+okayblue.patches.v13_0.add_naming_series_to_old_projects # 1-02-2021
+okayblue.patches.v13_0.update_payment_terms_outstanding
+okayblue.patches.v13_0.delete_old_bank_reconciliation_doctypes
+okayblue.patches.v13_0.update_vehicle_no_reqd_condition
+okayblue.patches.v13_0.rename_membership_settings_to_non_profit_settings
+okayblue.patches.v13_0.setup_uae_vat_fields
+execute:mrinimitable.db.set_value('System Settings', None, 'app_name', 'OKAYBlue')
+okayblue.patches.v12_0.purchase_receipt_status
+okayblue.patches.v13_0.fix_non_unique_represents_company
+okayblue.patches.v12_0.add_document_type_field_for_italy_einvoicing
+okayblue.patches.v13_0.update_shipment_status
+okayblue.patches.v13_0.remove_attribute_field_from_item_variant_setting
+okayblue.patches.v13_0.set_pos_closing_as_failed
+okayblue.patches.v13_0.update_timesheet_changes
+okayblue.patches.v13_0.add_doctype_to_sla #14-06-2021
+okayblue.patches.v13_0.bill_for_rejected_quantity_in_purchase_invoice
+okayblue.patches.v13_0.rename_issue_status_hold_to_on_hold
+okayblue.patches.v13_0.update_response_by_variance
+okayblue.patches.v13_0.update_job_card_details
+okayblue.patches.v13_0.add_missing_fg_item_for_stock_entry
+okayblue.patches.v13_0.update_subscription_status_in_memberships
+okayblue.patches.v13_0.update_amt_in_work_order_required_items
+okayblue.patches.v13_0.delete_orphaned_tables
+okayblue.patches.v13_0.update_tds_check_field #3
+okayblue.patches.v13_0.add_custom_field_for_south_africa #2
+okayblue.patches.v13_0.update_recipient_email_digest
+okayblue.patches.v13_0.shopify_deprecation_warning
+okayblue.patches.v13_0.remove_bad_selling_defaults
+okayblue.patches.v13_0.trim_whitespace_from_serial_nos  # 16-01-2022
+okayblue.patches.v13_0.migrate_stripe_api
+okayblue.patches.v13_0.reset_clearance_date_for_intracompany_payment_entries
+execute:mrinimitable.reload_doc("okayblue_integrations", "doctype", "TaxJar Settings")
+execute:mrinimitable.reload_doc("okayblue_integrations", "doctype", "Product Tax Category")
+okayblue.patches.v13_0.set_operation_time_based_on_operating_cost
+okayblue.patches.v13_0.create_gst_payment_entry_fields #27-11-2021
+okayblue.patches.v13_0.fix_invoice_statuses
+okayblue.patches.v13_0.replace_supplier_item_group_with_party_specific_item
+okayblue.patches.v13_0.update_dates_in_tax_withholding_category
+okayblue.patches.v14_0.update_opportunity_currency_fields
+okayblue.patches.v13_0.create_accounting_dimensions_in_pos_doctypes
+okayblue.patches.v13_0.create_custom_field_for_finance_book
+okayblue.patches.v13_0.modify_invalid_gain_loss_gl_entries #2
+okayblue.patches.v13_0.fix_additional_cost_in_mfg_stock_entry
+okayblue.patches.v13_0.set_status_in_maintenance_schedule_table
+okayblue.patches.v13_0.enable_scheduler_job_for_item_reposting
+okayblue.patches.v13_0.requeue_failed_reposts
+okayblue.patches.v13_0.update_job_card_status
+okayblue.patches.v13_0.enable_uoms
+okayblue.patches.v12_0.update_production_plan_status
+okayblue.patches.v13_0.healthcare_deprecation_warning
+okayblue.patches.v13_0.item_naming_series_not_mandatory
+okayblue.patches.v13_0.update_category_in_ltds_certificate
+okayblue.patches.v13_0.update_maintenance_schedule_field_in_visit
+okayblue.patches.v14_0.migrate_crm_settings
+okayblue.patches.v13_0.wipe_serial_no_field_for_0_qty
+okayblue.patches.v13_0.agriculture_deprecation_warning
+okayblue.patches.v13_0.hospitality_deprecation_warning
+okayblue.patches.v13_0.update_asset_quantity_field
+okayblue.patches.v13_0.delete_bank_reconciliation_detail
+okayblue.patches.v13_0.enable_provisional_accounting
+okayblue.patches.v13_0.non_profit_deprecation_warning
+okayblue.patches.v13_0.show_india_localisation_deprecation_warning
+okayblue.patches.v13_0.show_hr_payroll_deprecation_warning
+okayblue.patches.v13_0.reset_corrupt_defaults
+okayblue.patches.v13_0.create_accounting_dimensions_for_asset_repair
+okayblue.patches.v15_0.delete_taxjar_doctypes
+okayblue.patches.v15_0.delete_ecommerce_doctypes
+okayblue.patches.v14_0.update_reference_due_date_in_journal_entry
+okayblue.patches.v15_0.saudi_depreciation_warning
+okayblue.patches.v15_0.delete_saudi_doctypes
+okayblue.patches.v14_0.show_loan_management_deprecation_warning
+okayblue.patches.v14_0.clear_reconciliation_values_from_singles
+execute:mrinimitable.rename_doc("Report", "TDS Payable Monthly", "Tax Withholding Details", force=True)
+okayblue.patches.v14_0.update_proprietorship_to_individual
+okayblue.patches.v15_0.rename_subcontracting_fields
+okayblue.patches.v15_0.unset_incorrect_additional_discount_percentage
+okayblue.patches.v16_0.create_company_custom_fields
+
+[post_model_sync]
+okayblue.patches.v15_0.rename_gross_purchase_amount_to_net_purchase_amount
+okayblue.patches.v15_0.create_asset_depreciation_schedules_from_assets
+execute:mrinimitable.delete_doc_if_exists('Workspace', 'OKAYBlue Integrations Settings')
+okayblue.patches.v14_0.update_posting_datetime_and_dropped_indexes #22-02-2024
+okayblue.patches.v14_0.rename_ongoing_status_in_sla_documents
+okayblue.patches.v14_0.delete_shopify_doctypes
+okayblue.patches.v14_0.delete_healthcare_doctypes
+okayblue.patches.v14_0.delete_hub_doctypes
+okayblue.patches.v14_0.delete_hospitality_doctypes # 20-01-2022
+okayblue.patches.v14_0.delete_agriculture_doctypes # 15-06-2022
+okayblue.patches.v14_0.delete_education_doctypes
+okayblue.patches.v14_0.delete_datev_doctypes
+okayblue.patches.v14_0.rearrange_company_fields
+okayblue.patches.v13_0.update_sane_transfer_against
+okayblue.patches.v14_0.migrate_cost_center_allocations
+okayblue.patches.v13_0.update_reserved_qty_closed_wo
+okayblue.patches.v13_0.update_exchange_rate_settings
+okayblue.patches.v14_0.delete_amazon_mws_doctype
+okayblue.patches.v13_0.set_work_order_qty_in_so_from_mr
+okayblue.patches.v13_0.item_reposting_for_incorrect_sl_and_gl
+okayblue.patches.v14_0.update_batch_valuation_flag
+okayblue.patches.v14_0.delete_non_profit_doctypes
+okayblue.patches.v13_0.set_return_against_in_pos_invoice_references
+okayblue.patches.v13_0.remove_unknown_links_to_prod_plan_items # 24-03-2022
+okayblue.patches.v13_0.change_default_item_manufacturer_fieldtype
+okayblue.patches.v13_0.requeue_recoverable_reposts
+okayblue.patches.v14_0.discount_accounting_separation
+okayblue.patches.v13_0.create_accounting_dimensions_in_orders
+okayblue.patches.v13_0.set_per_billed_in_return_delivery_note
+execute:mrinimitable.delete_doc("DocType", "Naming Series")
+okayblue.patches.v13_0.job_card_status_on_hold
+okayblue.patches.v14_0.copy_is_subcontracted_value_to_is_old_subcontracting_flow
+okayblue.patches.v14_0.crm_ux_cleanup
+okayblue.patches.v14_0.migrate_existing_lead_notes_as_per_the_new_format
+okayblue.patches.v14_0.remove_india_localisation # 14-07-2022
+okayblue.patches.v13_0.fix_number_and_frequency_for_monthly_depreciation
+okayblue.patches.v14_0.remove_hr_and_payroll_modules # 20-07-2022
+okayblue.patches.v14_0.fix_crm_no_of_employees
+okayblue.patches.v14_0.create_accounting_dimensions_in_subcontracting_doctypes
+okayblue.patches.v14_0.fix_subcontracting_receipt_gl_entries
+okayblue.patches.v13_0.drop_unused_sle_index_parts
+okayblue.patches.v14_0.create_accounting_dimensions_for_asset_capitalization
+okayblue.patches.v14_0.update_partial_tds_fields
+okayblue.patches.v14_0.create_incoterms_and_migrate_shipment
+okayblue.patches.v14_0.create_accounting_dimensions_for_payment_request
+okayblue.patches.v14_0.update_entry_type_for_journal_entry
+okayblue.patches.v14_0.change_autoname_for_tax_withheld_vouchers
+okayblue.patches.v14_0.set_pick_list_status
+okayblue.patches.v13_0.update_docs_link
+okayblue.patches.v15_0.update_asset_value_for_manual_depr_entries
+okayblue.patches.v15_0.update_gpa_and_ndb_for_assdeprsch
+okayblue.patches.v14_0.create_accounting_dimensions_for_closing_balance
+okayblue.patches.v14_0.set_period_start_end_date_in_pcv
+okayblue.patches.v14_0.update_closing_balances #20-12-2024
+execute:mrinimitable.db.set_single_value("Accounts Settings", "merge_similar_account_heads", 0)
+okayblue.patches.v14_0.update_reference_type_in_journal_entry_accounts
+okayblue.patches.v14_0.update_subscription_details # 23-07-2025
+execute:mrinimitable.delete_doc("Report", "Tax Detail", force=True)
+okayblue.patches.v15_0.enable_all_leads
+okayblue.patches.v14_0.update_company_in_ldc
+okayblue.patches.v14_0.set_packed_qty_in_draft_delivery_notes
+execute:mrinimitable.delete_doc('DocType', 'Cash Flow Mapping Template Details', ignore_missing=True)
+execute:mrinimitable.delete_doc('DocType', 'Cash Flow Mapping', ignore_missing=True)
+execute:mrinimitable.delete_doc('DocType', 'Cash Flow Mapper', ignore_missing=True)
+execute:mrinimitable.delete_doc('DocType', 'Cash Flow Mapping Template', ignore_missing=True)
+execute:mrinimitable.delete_doc('DocType', 'Cash Flow Mapping Accounts', ignore_missing=True)
+okayblue.patches.v14_0.cleanup_workspaces
+okayblue.patches.v15_0.remove_loan_management_module #2023-07-03
+okayblue.patches.v14_0.set_report_in_process_SOA
+okayblue.buying.doctype.supplier.patches.migrate_supplier_portal_users
+execute:mrinimitable.defaults.clear_default("fiscal_year")
+okayblue.patches.v15_0.remove_exotel_integration
+okayblue.patches.v14_0.single_to_multi_dunning
+execute:mrinimitable.db.set_single_value('Selling Settings', 'allow_negative_rates_for_items', 0)
+okayblue.patches.v15_0.correct_asset_value_if_je_with_workflow
+okayblue.patches.v15_0.delete_woocommerce_settings_doctype
+okayblue.patches.v14_0.migrate_deferred_accounts_to_item_defaults
+okayblue.patches.v14_0.update_invoicing_period_in_subscription
+execute:mrinimitable.delete_doc("Page", "welcome-to-okayblue")
+okayblue.patches.v15_0.migrate_payment_request_status
+okayblue.patches.v15_0.delete_payment_gateway_doctypes
+okayblue.patches.v14_0.create_accounting_dimensions_in_sales_order_item
+okayblue.patches.v15_0.update_sre_from_voucher_details
+okayblue.patches.v14_0.rename_over_order_allowance_field
+okayblue.patches.v14_0.migrate_delivery_stop_lock_field
+okayblue.patches.v14_0.add_default_for_repost_settings
+okayblue.patches.v15_0.rename_daily_depreciation_to_depreciation_amount_based_on_num_days_in_month
+okayblue.patches.v15_0.rename_depreciation_amount_based_on_num_days_in_month_to_daily_prorata_based
+okayblue.patches.v15_0.set_reserved_stock_in_bin
+okayblue.patches.v14_0.create_accounting_dimensions_in_supplier_quotation
+okayblue.patches.v14_0.update_zero_asset_quantity_field
+execute:mrinimitable.db.set_single_value("Buying Settings", "project_update_frequency", "Each Transaction")
+execute:mrinimitable.db.set_default("date_format", mrinimitable.db.get_single_value("System Settings", "date_format"))
+okayblue.patches.v14_0.update_total_asset_cost_field
+okayblue.patches.v15_0.create_advance_payment_status
+okayblue.patches.v15_0.allow_on_submit_dimensions_for_repostable_doctypes #2025-06-19
+okayblue.patches.v14_0.create_accounting_dimensions_in_reconciliation_tool
+okayblue.patches.v14_0.update_flag_for_return_invoices #2024-03-22
+okayblue.patches.v15_0.create_accounting_dimensions_in_payment_request
+okayblue.patches.v14_0.update_pos_return_ledger_entries #2024-08-16
+okayblue.patches.v15_0.create_advance_payment_ledger_records #2025-07-08
+# below migration patch should always run last
+okayblue.patches.v14_0.migrate_gl_to_payment_ledger
+okayblue.stock.doctype.delivery_note.patches.drop_unused_return_against_index # 2023-12-20
+okayblue.patches.v14_0.set_maintain_stock_for_bom_item
+okayblue.patches.v15_0.delete_orphaned_asset_movement_item_records
+okayblue.patches.v15_0.fix_debit_credit_in_transaction_currency
+okayblue.patches.v15_0.rename_purchase_receipt_amount_to_purchase_amount
+okayblue.patches.v14_0.enable_set_priority_for_pricing_rules #1
+okayblue.patches.v15_0.rename_number_of_depreciations_booked_to_opening_booked_depreciations
+okayblue.patches.v15_0.add_default_operations
+okayblue.patches.v15_0.enable_old_serial_batch_fields
+okayblue.patches.v15_0.update_warehouse_field_in_asset_repair_consumed_item_doctype
+okayblue.patches.v15_0.update_asset_repair_field_in_stock_entry
+okayblue.patches.v15_0.update_total_number_of_booked_depreciations
+okayblue.patches.v15_0.do_not_use_batchwise_valuation
+okayblue.patches.v15_0.update_invoice_remarks
+okayblue.patches.v14_0.update_reports_with_range
+okayblue.patches.v15_0.drop_index_posting_datetime_from_sle
+okayblue.patches.v15_0.add_disassembly_order_stock_entry_type #1
+okayblue.patches.v15_0.set_standard_stock_entry_type
+okayblue.patches.v15_0.set_difference_amount_in_asset_value_adjustment
+okayblue.patches.v15_0.link_purchase_item_to_asset_doc
+okayblue.patches.v15_0.migrate_to_utm_analytics
+okayblue.patches.v15_0.update_sub_voucher_type_in_gl_entries
+okayblue.patches.v15_0.update_task_assignee_email_field_in_asset_maintenance_log
+okayblue.patches.v14_0.update_currency_exchange_settings_for_frankfurter
+okayblue.patches.v15_0.migrate_old_item_wise_tax_detail_data_format
+okayblue.patches.v15_0.set_is_exchange_gain_loss_in_payment_entry_deductions
+okayblue.patches.v14_0.update_stock_uom_in_work_order_item
+okayblue.patches.v15_0.enable_allow_existing_serial_no
+okayblue.patches.v15_0.update_cc_in_process_statement_of_accounts
+okayblue.patches.v15_0.refactor_closing_stock_balance #5
+okayblue.patches.v15_0.update_asset_status_to_work_in_progress
+okayblue.patches.v15_0.rename_manufacturing_settings_field
+okayblue.patches.v15_0.sync_auto_reconcile_config #2025-08-26
+execute:mrinimitable.db.set_single_value("Accounts Settings", "exchange_gain_loss_posting_date", "Payment")
+okayblue.patches.v14_0.disable_add_row_in_gross_profit
+okayblue.patches.v14_0.update_posting_datetime
+okayblue.patches.v15_0.rename_field_from_rate_difference_to_amount_difference
+okayblue.patches.v15_0.recalculate_amount_difference_field #2025-03-18
+okayblue.patches.v15_0.rename_sla_fields #2025-03-12
+okayblue.stock.doctype.stock_ledger_entry.patches.ensure_sle_indexes
+okayblue.patches.v15_0.update_query_report
+okayblue.patches.v15_0.set_purchase_receipt_row_item_to_capitalization_stock_item
+okayblue.patches.v15_0.update_payment_schedule_fields_in_invoices
+okayblue.patches.v15_0.rename_group_by_to_categorize_by
+execute:mrinimitable.db.set_single_value("Accounts Settings", "receivable_payable_fetch_method", "Buffered Cursor")
+okayblue.patches.v14_0.set_update_price_list_based_on
+okayblue.patches.v15_0.update_journal_entry_type
+okayblue.patches.v15_0.set_grand_total_to_default_mop
+execute:mrinimitable.db.set_single_value("Accounts Settings", "use_legacy_budget_controller", False)
+okayblue.patches.v15_0.set_cancelled_status_to_cancelled_pos_invoice
+okayblue.patches.v15_0.rename_group_by_to_categorize_by_in_custom_reports
+okayblue.patches.v15_0.remove_agriculture_roles
+okayblue.patches.v14_0.update_full_name_in_contract
+okayblue.patches.v15_0.drop_sle_indexes #2025-09-18
+okayblue.patches.v15_0.update_pick_list_fields
+execute:mrinimitable.db.set_single_value("Accounts Settings", "confirm_before_resetting_posting_date", 1)
+okayblue.patches.v15_0.rename_pos_closing_entry_fields #2025-06-13
+okayblue.patches.v15_0.update_pegged_currencies
+okayblue.patches.v15_0.set_status_cancelled_on_cancelled_pos_opening_entry_and_pos_closing_entry
+okayblue.patches.v15_0.set_company_on_pos_inv_merge_log
+okayblue.patches.v15_0.update_payment_ledger_entries_against_advance_doctypes
+okayblue.patches.v15_0.rename_price_list_to_buying_price_list
+okayblue.patches.v15_0.repost_gl_entries_with_no_account_subcontracting #2025-08-04
+okayblue.patches.v15_0.patch_missing_buying_price_list_in_material_request
+okayblue.patches.v15_0.remove_sales_partner_from_consolidated_sales_invoice
+okayblue.patches.v15_0.update_uae_zero_rated_fetch
+okayblue.patches.v15_0.add_company_payment_gateway_account
+okayblue.patches.v16_0.set_invoice_type_in_pos_settings
+okayblue.patches.v15_0.update_fieldname_in_accounting_dimension_filter
+okayblue.patches.v16_0.make_workstation_operating_components #1
+okayblue.patches.v16_0.set_reporting_currency
+okayblue.patches.v16_0.set_posting_datetime_for_sabb_and_drop_indexes
+okayblue.patches.v16_0.update_serial_no_reference_name

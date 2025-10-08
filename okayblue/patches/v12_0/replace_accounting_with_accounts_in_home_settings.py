@@ -1,0 +1,8 @@
+import mrinimitable
+
+
+def execute():
+	mrinimitable.db.sql(
+		"""UPDATE `tabUser` SET `home_settings` = REPLACE(`home_settings`, 'Accounting', 'Accounts')"""
+	)
+	mrinimitable.cache().delete_key("home_settings")

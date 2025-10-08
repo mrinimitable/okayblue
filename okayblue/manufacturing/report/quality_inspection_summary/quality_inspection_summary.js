@@ -1,0 +1,39 @@
+// Copyright (c) 2016, Mrinimitable Technologies Pvt. Ltd. and contributors
+// For license information, please see license.txt
+
+mrinimitable.query_reports["Quality Inspection Summary"] = {
+	filters: [
+		{
+			label: __("From Date"),
+			fieldname: "from_date",
+			fieldtype: "Date",
+			default: mrinimitable.datetime.add_months(mrinimitable.datetime.get_today(), -12),
+			reqd: 1,
+		},
+		{
+			label: __("To Date"),
+			fieldname: "to_date",
+			fieldtype: "Date",
+			default: mrinimitable.datetime.get_today(),
+			reqd: 1,
+		},
+		{
+			label: __("Status"),
+			fieldname: "status",
+			fieldtype: "Select",
+			options: ["", "Accepted", "Rejected"],
+		},
+		{
+			label: __("Item Code"),
+			fieldname: "item_code",
+			fieldtype: "Link",
+			options: "Item",
+		},
+		{
+			label: __("Inspected By"),
+			fieldname: "inspected_by",
+			fieldtype: "Link",
+			options: "User",
+		},
+	],
+};
